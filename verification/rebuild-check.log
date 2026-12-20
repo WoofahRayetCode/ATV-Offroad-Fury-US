@@ -1,0 +1,20 @@
+== [1/6] disc
+already in place
+boots cdrom0:\SCUS_971.04;1
+PCSX2 patch files for it end in _70E7AF78.pnach
+== [2/6] executable
+games/atv1/disc/SCUS_971.04
+== [3/6] machine code to C++
+123 units written to <project>/upstream/ps2-native-recomp/generated/atv1
+== [4/6] exploring
+avx2: on (this PC has it): -mavx2 -ffp-contract=off, PS2_AVX2=0 turns it off
+[port] testing round 1 of at most 8
+round 1: frame limit reached, 0 new entry points, 0 new window images
+frames of the last run are in games/atv1/shots, its log in games/atv1/explore.log
+== [5/6] vector unit programs
+103 VU programs, 57 of them jump targets
+== [6/6] builds
+
+Play it natively:  build/native-atv1/ps2run --disc games/atv1/disc.iso --window --game-dir games/atv1 --memcard games/atv1/atv1.ps2
+Rebuild complete. Package updated: <project>/ATV-Offroad-Fury-PC
+REBUILD_RC=0

@@ -1,0 +1,49 @@
+# Freebuff Desktop local state.
+/.freebuff/
+
+# Game data, disc images, memory cards, saves, save states and recordings.
+# Never commit these: they contain game data or private player data.
+/disc/
+/ATV-Offroad-Fury-PC/game/
+*.iso
+*.bin
+*.cue
+*.chd
+*.cso
+*.elf
+*.ps2
+*.mcd
+*.mc2
+*.sav
+*.state
+*.sstate
+*.inputs
+*.pnach
+*.dmp
+
+# Built game program and runtime DLLs in the playable package.
+# ps2run.exe contains translated game code; keep it local.
+/ATV-Offroad-Fury-PC/*.exe
+/ATV-Offroad-Fury-PC/*.dll
+
+# Build output, generated game code, downloaded dependencies and portable tools.
+# The upstream .gitignore also has rules for these paths.
+/upstream/ps2-native-recomp/build/
+/upstream/ps2-native-recomp/games/
+/upstream/ps2-native-recomp/generated/
+/upstream/ps2-native-recomp/tools/portable/
+/upstream/ps2-native-recomp/third_party/dxc/
+/upstream/ps2-native-recomp/third_party/sdl2/
+/upstream/ps2-native-recomp/third_party/wgpu-native/
+
+# Python and editor/OS clutter.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+*.zip
+*.7z
+*.rar

@@ -1,0 +1,147 @@
+[run] started with: ps2run.exe --disc disc.iso --game-dir game --memcard atv1.ps2 --misses misses.txt --frames 6300 --press 300:start --press 600:cross --press 900:cross --press 1200:cross --press 1500:cross --press 1650:down:6 --press 1800:cross --press 2100:cross --press 2400:cross --press 2700:cross --press 3000:cross --press 3300:cross --press 3600:cross --press 3900:cross:2400 --press 4800:lleft:150 --press 5400:lright:150 --frames-dir shots --frame-every 300
+[env] no PS2_ variable is set
+[disc] games/atv1/disc.iso: 711 files, 430832 sectors, layer 1 at 0
+[elf] read cdrom0:\SCUS_971.04;1 from disc (3009532 bytes)
+[vu] compiled in: 103 VU1 programs, 0 VU0 programs
+[gpu] NVIDIA GeForce RTX 5060 Laptop GPU () on Direct3D 12
+[gpu] graphics API: Direct3D 12 (the default on Windows; PS2_GPU_BACKEND=vulkan or dx12 picks)
+[gpu] Direct3D 12 shader compiler: DXC (PS2_DX12_COMPILER=fxc|dxc picks)
+[gpu] shader sums written as fma() (DXC)
+[gpu] draw program without wgpu's run-time checks (NVIDIA graphics on Windows; PS2_GPU_TRUSTED=0 turns it off)
+[gpu] uploads in 8 x 8 squares (PS2_GPU_UPLOAD_BLOCKS=0 turns it off)
+[gpu] mipmap draw program compiled in 726 ms
+[gpu] 10 shaders compiled in 922 ms
+[mc] card in slot 1: ../../tools/test-national2/atv1.ps2 (new, unformatted)
+[timer] T0 mode 0x082: bus clock/256, no gate, compare 0x0000 (frame 172, pc 0x001E1F7C)
+[timer] T0 mode 0x282: bus clock/256, no gate, overflow interrupt, compare 0x0000 (frame 172, pc 0x001E1F7C)
+[timer] T1 mode 0x082: bus clock/256, no gate, compare 0x0000 (frame 172, pc 0x001E1F7C)
+[timer] T1 mode 0x282: bus clock/256, no gate, overflow interrupt, compare 0x0000 (frame 172, pc 0x001E1F7C)
+[sif] IOP reboot requested with "rom0:UDNL cdrom0:\IOPRP165.IMG;1"
+[sif] the IOP image cdrom0:\IOPRP165.IMG;1 holds 4 modules (sizes in bytes); 4 we stand in for: SIFCMD 9441, FILEIO 9245, CDVDMAN 44741, CDVDFSV 35093
+[sif]   modules we do not stand in for (not run at the reboot): none
+[sif]   no boot list (IOPBTCONF) in it: the console's own list starts, with the image's modules in place of the same names
+[sif] FILEIO from cdrom0:\IOPRP165.IMG;1 reports 1650, synchronous protocol
+[sif] the IOP starts fresh (mode 0): 0 modules and 0 threads of the game are gone
+[loadfile] cdrom0:\SIO2MAN.IRX;1
+[loadfile] cdrom0:\PADMAN.IRX;1
+[loadfile] cdrom0:\MTAPMAN.IRX;1
+[loadfile] cdrom0:\MCMAN.IRX;1
+[io] DelDrv mc: no such driver
+[io] AddDrv mc (device 0x0003B884, init 0x0003A6B0, ra 0x0003A988)
+[loadfile] cdrom0:\MCSERV.IRX;1
+[loadfile] cdrom0:\LIBSD.IRX;1
+[loadfile] cdrom0:\989SND.IRX;1
+[iop-tty] 
+[iop-tty] ========================================================
+[iop-tty] 989snd (c)2000, 2001 Sony Computer Entertainment America
+[iop-tty] by Buzz Burrowes                               v1.8.0
+[iop-tty] ========================================================
+[iop-tty]     Thread Priorities:
+[iop-tty]                          Sound Tick = 9
+[iop-tty]                                 RPC = 17
+[iop-tty]                           Streaming = 18, 19, 20, 21
+[iop-tty] ========================================================
+[iop-tty] 
+[iop-io] read 0x1F808280 = 0x0 (pc 0x0002069C)
+[gs] SetGsCrt interlace 1 mode 0x2 field 1
+[gs] SetGsCrt interlace 1 mode 0x2 field 0
+[dma] gif tag id 1 qwc 10 addr 0x00000000 data 0x004BCE90
+[dma] gif tag id 7 qwc 0 addr 0x00000000 data 0x004BCF40
+[dma] gif tag id 1 qwc 11 addr 0x00000000 data 0x004BCE90
+[dma] gif tag id 7 qwc 0 addr 0x00000000 data 0x004BCF50
+[iop-io] write 0x1F801404 = 0xBF900000 (pc 0x00053DF4)
+[iop-io] write 0x1F80140C = 0xBF900800 (pc 0x00053DF8)
+[iop-io] read 0x1F8010F0 = 0x0 (pc 0x00053DFC)
+[iop-io] read 0x1F801570 = 0x0 (pc 0x00053E0C)
+[iop-io] write 0x1F801014 = 0x200B31E1 (pc 0x00053E1C)
+[iop-io] write 0x1F801414 = 0x200B31E1 (pc 0x00053E74)
+[iop-io] write 0x1F900B60 = 0x0 (pc 0x00054924)
+[iop-io] write 0x1F900B62 = 0x0 (pc 0x00054928)
+[gpu] waited 0 ms for the mipmap draw program
+[ee] halted: frame limit reached
+[thread] 1 status 1 prio 0 wait 0/3 pc 0x001F8289 ra 0x001F81B4 (running)
+[thread]   stack: 001F802C 00164474 001DFB30 00164F34 001E2490 001000A0
+[iop] module 1 SIO2MAN at 0x00020000
+[iop] module 2 PADMAN at 0x00021300
+[iop] module 3 MTAPMAN at 0x0002A600
+[iop] module 4 MCMAN at 0x0002C300
+[iop] module 5 MCSERV at 0x0004FC00
+[iop] module 6 LIBSD at 0x00053000
+[iop] module 7 989SND at 0x00057800
+[iop] thread 1 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 2 status 4 prio 16 wait 4/1 pc 0x000208DC (waits on event flag 1 (bits now 0x0, it wants 0x15, any of them))
+[iop] thread 3 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 4 status 4 prio 46 wait 8/173044 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000100))
+[iop] thread 5 status 4 prio 46 wait 8/173268 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000101))
+[iop] thread 6 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 7 status 4 prio 46 wait 8/180160 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000901))
+[iop] thread 8 status 4 prio 46 wait 8/180184 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000902))
+[iop] thread 9 status 4 prio 46 wait 8/180208 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000903))
+[iop] thread 10 status 4 prio 46 wait 8/180232 pc 0x00001020 (the RPC server loop waits for a call (server 0x800009FE))
+[iop] thread 11 status 4 prio 46 wait 8/180256 pc 0x00001020 (the RPC server loop waits for a call (server 0x800009FF))
+[iop] thread 12 status 4 prio 20 wait 4/2 pc 0x0002AF4C (waits on event flag 2 (bits now 0x0, it wants 0x3, any of them))
+[iop] thread 13 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 14 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 15 status 4 prio 104 wait 8/2058120 pc 0x00001020 (the RPC server loop waits for a call (server 0x80000400))
+[iop] thread 16 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 17 status 16 prio 8 wait 0/0 pc 0x00001010 (not started)
+[iop] thread 18 status 4 prio 17 wait 8/2054024 pc 0x00001020 (the RPC server loop waits for a call (server 0x00123456))
+[iop] thread 19 status 2 prio 20 wait 0/4 pc 0x0002133C (ready (waits for the processor))
+[iop] thread 20 status 4 prio 46 wait 4/4 pc 0x0002133C (waits on event flag 4 (bits now 0x1, it wants 0x1004, any of them))
+[iop] thread 21 status 4 prio 46 wait 4/5 pc 0x0002133C (waits on event flag 5 (bits now 0x0, it wants 0x1100, any of them))
+[iop] thread 22 status 16 prio 46 wait 0/5 pc 0x00023BE4 (not started)
+[iop] thread 23 status 16 prio 46 wait 0/5 pc 0x00023D20 (not started)
+[iop] thread 24 status 16 prio 46 wait 0/5 pc 0x00023E58 (not started)
+[iop] thread 25 status 16 prio 46 wait 0/5 pc 0x00023FF8 (not started)
+[iop] thread 26 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 27 status 4 prio 46 wait 4/6 pc 0x0002133C (waits on event flag 6 (bits now 0x0, it wants 0x1001, any of them))
+[iop] thread 28 status 4 prio 46 wait 4/6 pc 0x0002133C (waits on event flag 6 (bits now 0x0, it wants 0x1100, any of them))
+[iop] thread 29 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 30 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 31 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 32 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 33 status 4 prio 46 wait 4/7 pc 0x0002133C (waits on event flag 7 (bits now 0x0, it wants 0x1001, any of them))
+[iop] thread 34 status 4 prio 46 wait 4/7 pc 0x0002133C (waits on event flag 7 (bits now 0x0, it wants 0x1100, any of them))
+[iop] thread 35 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 36 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 37 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 38 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 39 status 4 prio 46 wait 4/8 pc 0x0002133C (waits on event flag 8 (bits now 0x0, it wants 0x1001, any of them))
+[iop] thread 40 status 4 prio 46 wait 4/8 pc 0x0002133C (waits on event flag 8 (bits now 0x0, it wants 0x1100, any of them))
+[iop] thread 41 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 42 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 43 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 44 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 45 status 4 prio 46 wait 4/9 pc 0x0002133C (waits on event flag 9 (bits now 0x0, it wants 0x1001, any of them))
+[iop] thread 46 status 4 prio 46 wait 4/9 pc 0x0002133C (waits on event flag 9 (bits now 0x0, it wants 0x1100, any of them))
+[iop] thread 47 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 48 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 49 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 50 status 16 prio 46 wait 0/0 pc 0x00000000 (not started)
+[iop] thread 51 status 4 prio 9 wait 1/0 pc 0x0005B94C (asleep (SleepThread: waits for a wake-up))
+[iop] thread 52 status 4 prio 18 wait 3/11 pc 0x00064AF8 (waits on semaphore 11 (count 0, 1 waiting))
+[iop] thread 53 status 4 prio 20 wait 3/10 pc 0x00063BDC (waits on semaphore 10 (count 0, 1 waiting))
+[iop] thread 54 status 4 prio 19 wait 3/12 pc 0x00064E88 (waits on semaphore 12 (count 0, 1 waiting))
+[iop] thread 55 status 4 prio 21 wait 3/13 pc 0x000643C8 (waits on semaphore 13 (count 0, 1 waiting))
+[sif] endpoint 0x80000596 call fn 1 is waiting for its reply
+[sif] 0 packets wait for the EE (processed 1)
+[sif] commands from the EE: 0x80000002 x2 0x80000009 x16 0x8000000A x31449
+[sif] EE binds by server id: 0x00123456 x1 0x80000003 x1 0x80000006 x1 0x80000100 x1 0x80000101 x1 0x80000400 x1 0x80000592 x1 0x80000593 x1 0x80000595 x1 0x80000596 x1 0x8000059A x1 0x80000901 x1 0x80000902 x1 0x80000903 x1 0x800009FE x1 0x800009FF x1
+[sif] EE calls by server id: 0x00123456 x12909 0x80000003 x7 0x80000006 x7 0x80000100 x65 0x80000400 x2 0x80000592 x1 0x80000593 x223 0x80000595 x622 0x80000596 x1 0x8000059A x222 0x80000901 x2 0x80000903 x17388
+[sif] RPC servers of IOP modules: 0x80000100 (function 0x00028250, 65 EE calls) 0x80000101 (function 0x00028460, 0 EE calls) 0x80000901 (function 0x0002B450, 2 EE calls) 0x80000902 (function 0x0002B520, 0 EE calls) 0x80000903 (function 0x0002B5F0, 17388 EE calls) 0x800009FE (function 0x0002B6C0, 0 EE calls) 0x800009FF (function 0x0002B790, 0 EE calls) 0x00123456 (function 0x00058668, 12909 EE calls) 0x80000400 (function 0x0004FD44, 2 EE calls)
+[gpu] 7497 submits, dispatches: upload 89502 copy_read 0 copy_write 0 load_clut 0 display 21 raster 96406 resolve 0 snapshot 1 decode 6994 zmerge 0
+[gpu] mipmaps: 0 setups (0 shapes) read levels above 0, 119767 setups (2447490 shapes) only pick the filter per pixel
+[gs] 273070091 primitives drawn, register writes: 00:15959098 01:391345 02:371178 04:298599932 05:810408 06:8881863 08:134609 0C:30585324 0D:345184 14:94040 18:40041 1A:4342 3B:122607 3D:2 3F:7680880 40:46565 42:128085 45:4341 46:4341 47:666279 4C:17390 4E:396577 50:131870 51:512330 52:131870 53:512330
+[pace] 4439 new pictures in 6300 refreshes (one every 1.42); gaps of 1 refresh 3470, 2 850, 3 3, 4 or more 115; held 0 times (pace: off)
+[ipu] commands: 0:1136 1:370 2:350532 3:1341351 4:1527538 5:32 6:4 7:710 9:4 stalls 163 out 43906464 qwords, busy 0 decoding 0 cmd 0x1C010000 in 16 bytes bit 56 out 0
+[dma] starts: ch0=2 ch1=11060 ch2=179834 ch3=351612 ch4=1291 ch5=0 ch6=0 ch7=0 ch8=0 ch9=291131
+[gif] path 1 tags: packed 24131981 reglist 0 image 0
+[gif] path 2 tags: packed 19572 reglist 0 image 0
+[gif] path 3 tags: packed 679682 reglist 12822 image 512330
+[vif0] 00:13 01:1 04:1 05:1 20:1 4A:2
+[vif1] 00:8351471 01:470966 02:497136 03:497136 04:1 05:1 06:1 10:160706 11:839434 13:150173 14:742600 17:4447691 20:1 4A:222361 50:19572 64:3557850 68:3557850 6C:7834702 6D:470965
+[vif1] 5190291 programs started on VU1, 4539090 held back until the UNPACKs behind their MSCAL were done
+[spin] 4812416 cycles of waiting loops skipped (0.0 % of the time since this run started)
+[ee] stopped after 6300 frames, 31166104933 cycles: frame limit reached
+[mc] card use so far: 1 page reads, 0 page writes, 0 block erases
+NATIONAL2_RC=0

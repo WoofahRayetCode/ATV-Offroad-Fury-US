@@ -1,0 +1,45 @@
+== fetching wgpu-native for the native runner
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0 57 14.81M  57  8.51M   0      0  6.30M      0   00:02   00:01   00:01  8.39M100 14.81M 100 14.81M   0      0  6.43M      0   00:02   00:02          8.39M100 14.81M 100 14.81M   0      0  6.42M      0   00:02   00:02          8.39M100 14.81M 100 14.81M   0      0  6.42M      0   00:02   00:02          8.39M
+wgpu-native v29.0.1.1 in <project>/upstream/ps2-native-recomp/third_party/wgpu-native
+== fetching SDL2 for the native runner
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0 65 13.59M  65  8.94M   0      0  6.91M      0   00:01   00:01          8.87M100 13.59M 100 13.59M   0      0  6.60M      0   00:02   00:02          8.87M100 13.59M 100 13.59M   0      0  6.60M      0   00:02   00:02          8.87M100 13.59M 100 13.59M   0      0  6.60M      0   00:02   00:02          8.87M
+SDL2 2.32.10 in <project>/upstream/ps2-native-recomp/third_party/sdl2
+== fetching the DXC shader compiler for the native runner
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0 28 30.79M  28  8.63M   0      0  6.33M      0   00:04   00:01   00:03  8.62M 44 30.79M  44 13.63M   0      0  5.77M      0   00:05   00:02   00:03  6.81M 64 30.79M  64 19.76M   0      0  5.87M      0   00:05   00:03   00:02  6.57M 87 30.79M  87 26.95M   0      0  6.16M      0   00:04   00:04          6.72M100 30.79M 100 30.79M   0      0  6.36M      0   00:04   00:04          6.72M100 30.79M 100 30.79M   0      0  6.36M      0   00:04   00:04          6.72M100 30.79M 100 30.79M   0      0  6.36M      0   00:04   00:04          6.72M
+warning:  <project>/upstream/ps2-native-recomp/third_party/dxc/dxc.zip appears to use backslashes as path separators
+DXC v1.9.2609 in <project>/upstream/ps2-native-recomp/third_party/dxc
+ninja: Entering directory `<project>/upstream/ps2-native-recomp/build/tools'
+[1/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/r5900.cpp.obj
+[2/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/snr2.cpp.obj
+[3/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/elf.cpp.obj
+[4/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/analysis.cpp.obj
+[5/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/eerecomp_gen.cpp.obj
+[6/11] Building CXX object CMakeFiles/vurecomp.dir/recomp/vurecomp.cpp.obj
+[7/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/main.cpp.obj
+<project>/upstream/ps2-native-recomp/recomp/main.cpp:251:124: warning: missing field 'soft' initializer [-Wmissing-field-initializers]
+  251 |         std::vector<Translation> translations{{&image, &program, imports.empty() ? nullptr : &imports, "", false, "", 0, {}}};
+      |                                                                                                                            ^
+<project>/upstream/ps2-native-recomp/recomp/main.cpp:272:154: warning: missing field 'soft' initializer [-Wmissing-field-initializers]
+  272 |             translations.push_back({&images.back(), &programs.back(), &m.links, "m_" + m.name + "_", true, m.name, m.size, checks_for(m, programs.back())});
+      |                                                                                                                                                          ^
+<project>/upstream/ps2-native-recomp/recomp/main.cpp:330:88: warning: missing field 'soft' initializer [-Wmissing-field-initializers]
+  330 |                                     checks_for_window(o, programs.back()), true, o.base});
+      |                                                                                        ^
+<project>/upstream/ps2-native-recomp/recomp/main.cpp:388:155: warning: missing field 'soft' initializer [-Wmissing-field-initializers]
+  388 |                 translations.push_back({&images.back(), &programs.back(), nullptr, "m_" + name + "_", false, name, o.size, std::move(checks), true, p.base});
+      |                                                                                                                                                           ^
+4 warnings generated.
+[8/11] Building CXX object CMakeFiles/eerecomp.dir/recomp/codegen.cpp.obj
+[9/11] Linking CXX executable eerecomp.exe
+[10/11] Building CXX object CMakeFiles/vurecomp.dir/recomp/vurecomp_gen.cpp.obj
+[11/11] Linking CXX executable vurecomp.exe
+== ready

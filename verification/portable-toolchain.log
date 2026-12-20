@@ -1,0 +1,78 @@
+Note: the folder path is long. Windows stops at 260 characters, and the compiler has deep folders. A shorter path is safer.
+Portable toolchain folder: <project>\upstream\ps2-native-recomp\tools\portable
+[1/6] llvm-mingw 20260908 (clang 23.1.1, UCRT, x86_64) : 181.8 MB
+  18.2 of 181.8 MB (10%)
+  36.4 of 181.8 MB (20%)
+  54.6 of 181.8 MB (30%)
+  72.7 of 181.8 MB (40%)
+  90.9 of 181.8 MB (50%)
+  109.1 of 181.8 MB (60%)
+  127.3 of 181.8 MB (70%)
+  145.5 of 181.8 MB (80%)
+  163.7 of 181.8 MB (90%)
+  181.8 of 181.8 MB (100%)
+  checksum ok
+  unpacking
+  done in 36 s
+[2/6] CMake 4.4.4 : 51.9 MB
+  5.2 of 51.9 MB (10%)
+  10.4 of 51.9 MB (20%)
+  15.6 of 51.9 MB (30%)
+  20.8 of 51.9 MB (40%)
+  25.9 of 51.9 MB (50%)
+  31.1 of 51.9 MB (60%)
+  36.3 of 51.9 MB (70%)
+  41.5 of 51.9 MB (80%)
+  46.7 of 51.9 MB (90%)
+  51.9 of 51.9 MB (100%)
+  checksum ok
+  unpacking
+  done in 13 s
+[3/6] Ninja 1.13.2 : 0.3 MB
+  checksum ok
+  unpacking
+  done in 0 s
+[4/6] Python 3.13.16 (embeddable package, amd64) : 10.9 MB
+  1.1 of 10.9 MB (10%)
+  2.2 of 10.9 MB (20%)
+  3.3 of 10.9 MB (30%)
+  4.4 of 10.9 MB (40%)
+  5.5 of 10.9 MB (50%)
+  6.5 of 10.9 MB (60%)
+  7.6 of 10.9 MB (70%)
+  8.7 of 10.9 MB (80%)
+  9.8 of 10.9 MB (90%)
+  10.9 of 10.9 MB (100%)
+  checksum ok
+  unpacking
+  done in 2 s
+[5/6] MinGit 2.56.0.2 (64-bit): bash and the Unix tools : 38 MB
+  3.8 of 38 MB (10%)
+  7.6 of 38 MB (20%)
+  11.4 of 38 MB (30%)
+  15.2 of 38 MB (40%)
+  19 of 38 MB (50%)
+  22.8 of 38 MB (60%)
+  26.6 of 38 MB (70%)
+  30.4 of 38 MB (80%)
+  34.2 of 38 MB (90%)
+  38 of 38 MB (100%)
+  checksum ok
+  unpacking
+  done in 6 s
+[6/6] BusyBox for Windows FRP-6075 (64-bit): the small Unix commands MinGit lacks : 0.6 MB
+  checksum ok
+  setting up
+  done in 2 s
+Checking that every tool starts:
+  clang++     clang version 23.1.1 (https://github.com/llvm/llvm-project.git 6dfe1677ab8dffbc6ec13d53a1e0215d75147689)
+  cmake       cmake version 4.4.4
+  ninja       1.13.2
+  python      Python 3.13.16
+  bash        GNU bash, version 5.3.15(2)-release (x86_64-pc-cygwin)
+  busybox     BusyBox v1.38.0-FRP-6075-g169694ebd (2026-05-06 12:57:04 UTC)
+
+Ready: 975.4 MB on disk in <project>\upstream\ps2-native-recomp\tools\portable, 283.5 MB downloaded this time, 64 s.
+Next: start tools\portable\shell.cmd (or run  . tools\portable\env.ps1  in a fresh PowerShell) and then
+  bash scripts/setup.sh --native-only
+PORTABLE_SETUP_RC=0

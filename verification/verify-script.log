@@ -1,0 +1,3 @@
+Running 3,900 frames at 4x (about one minute)...
+PASS: 3,900 frames, 2556 x 1792 capture, exit 0, 0 missed code.
+VERIFY_SCRIPT_RC=0

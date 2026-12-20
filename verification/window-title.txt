@@ -1,0 +1,6 @@
+Observed while the 4x launcher ran in windowed mode (Get-Process ps2run | Select MainWindowTitle):
+
+ATV Offroad Fury   |   F1 = menu   |   ps2-native-recomp  59.4 fps  CPU 14%  GPU 4%  RAM 512 MB  audio 141 ms
+
+Process: ps2run.exe (PID 31528), Responding = True, MainWindowTitle = ATV Offroad Fury
+Window test: 1000 frames in 14.15 s, exit code 0, 59.4 fps, audio queue ran dry 0 times, 0 samples dropped.
